@@ -1,0 +1,6 @@
+{
+  "name": "ZYLO",
+  "description": "Purple-themed social media app with Stories, Reels, Feed, Messaging, AI Dost, Meta AI, and creator tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
